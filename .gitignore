@@ -1,0 +1,7 @@
+datasets/
+runs/engine/iter*_dagger/
+runs/engine/iter*_hard/
+logs/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

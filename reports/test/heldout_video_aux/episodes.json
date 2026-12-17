@@ -1,0 +1,1802 @@
+[
+ {
+  "track_seed": 2000,
+  "episode_seed": 797000,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 436,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2000,
+  "episode_seed": 797001,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 420,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2000,
+  "episode_seed": 797002,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 585,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2000,
+  "episode_seed": 797003,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 865,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2000,
+  "episode_seed": 797004,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 433,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2001,
+  "episode_seed": 797010,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 740,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2001,
+  "episode_seed": 797011,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 535,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2001,
+  "episode_seed": 797012,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 898,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2001,
+  "episode_seed": 797013,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 493,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2001,
+  "episode_seed": 797014,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 494,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2002,
+  "episode_seed": 797020,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1285,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2002,
+  "episode_seed": 797021,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 714,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2002,
+  "episode_seed": 797022,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 872,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2002,
+  "episode_seed": 797023,
+  "route_completion": 0.7743958251056665,
+  "driving_score": 0.4646374950633999,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": true,
+  "timed_out": false,
+  "steps": 766,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2002,
+  "episode_seed": 797024,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 926,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2003,
+  "episode_seed": 797030,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 532,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2003,
+  "episode_seed": 797031,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 537,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2003,
+  "episode_seed": 797032,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1251,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2003,
+  "episode_seed": 797033,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1526,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2003,
+  "episode_seed": 797034,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 863,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2004,
+  "episode_seed": 797040,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 482,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2004,
+  "episode_seed": 797041,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 702,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2004,
+  "episode_seed": 797042,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 969,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2004,
+  "episode_seed": 797043,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 754,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2004,
+  "episode_seed": 797044,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 445,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2005,
+  "episode_seed": 797050,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 479,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2005,
+  "episode_seed": 797051,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 686,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2005,
+  "episode_seed": 797052,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1185,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2005,
+  "episode_seed": 797053,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1130,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2005,
+  "episode_seed": 797054,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1104,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2006,
+  "episode_seed": 797060,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1477,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2006,
+  "episode_seed": 797061,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1007,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2006,
+  "episode_seed": 797062,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 752,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2006,
+  "episode_seed": 797063,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 495,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2006,
+  "episode_seed": 797064,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 519,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2007,
+  "episode_seed": 797070,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 427,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2007,
+  "episode_seed": 797071,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1187,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2007,
+  "episode_seed": 797072,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1569,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2007,
+  "episode_seed": 797073,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 427,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2007,
+  "episode_seed": 797074,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 726,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2008,
+  "episode_seed": 797080,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1396,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2008,
+  "episode_seed": 797081,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 504,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2008,
+  "episode_seed": 797082,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 496,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2008,
+  "episode_seed": 797083,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 504,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2008,
+  "episode_seed": 797084,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 949,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2009,
+  "episode_seed": 797090,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 550,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2009,
+  "episode_seed": 797091,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 736,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2009,
+  "episode_seed": 797092,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 443,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2009,
+  "episode_seed": 797093,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 439,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2009,
+  "episode_seed": 797094,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1018,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2010,
+  "episode_seed": 797100,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 755,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2010,
+  "episode_seed": 797101,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1032,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2010,
+  "episode_seed": 797102,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 688,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2010,
+  "episode_seed": 797103,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 799,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2010,
+  "episode_seed": 797104,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1276,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2011,
+  "episode_seed": 797110,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 762,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2011,
+  "episode_seed": 797111,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 626,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2011,
+  "episode_seed": 797112,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 481,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2011,
+  "episode_seed": 797113,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1124,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2011,
+  "episode_seed": 797114,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1123,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2012,
+  "episode_seed": 797120,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1030,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2012,
+  "episode_seed": 797121,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 526,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2012,
+  "episode_seed": 797122,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 722,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2012,
+  "episode_seed": 797123,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 526,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2012,
+  "episode_seed": 797124,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 820,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2013,
+  "episode_seed": 797130,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1037,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2013,
+  "episode_seed": 797131,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1170,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2013,
+  "episode_seed": 797132,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 559,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2013,
+  "episode_seed": 797133,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 994,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2013,
+  "episode_seed": 797134,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1744,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2014,
+  "episode_seed": 797140,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1129,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2014,
+  "episode_seed": 797141,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 495,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2014,
+  "episode_seed": 797142,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 913,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2014,
+  "episode_seed": 797143,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 836,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2014,
+  "episode_seed": 797144,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 531,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2015,
+  "episode_seed": 797150,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 443,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2015,
+  "episode_seed": 797151,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 953,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2015,
+  "episode_seed": 797152,
+  "route_completion": 0.25400821925449724,
+  "driving_score": 0.15240493155269833,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": true,
+  "timed_out": false,
+  "steps": 142,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2015,
+  "episode_seed": 797153,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 732,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2015,
+  "episode_seed": 797154,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 486,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2016,
+  "episode_seed": 797160,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 587,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2016,
+  "episode_seed": 797161,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 949,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2016,
+  "episode_seed": 797162,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 832,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2016,
+  "episode_seed": 797163,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 438,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2016,
+  "episode_seed": 797164,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1428,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2017,
+  "episode_seed": 797170,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 897,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2017,
+  "episode_seed": 797171,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 941,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2017,
+  "episode_seed": 797172,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 472,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "gentle",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2017,
+  "episode_seed": 797173,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 890,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2017,
+  "episode_seed": 797174,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1196,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "gentle",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2018,
+  "episode_seed": 797180,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 928,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2018,
+  "episode_seed": 797181,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 878,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2018,
+  "episode_seed": 797182,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 524,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "noisy",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2018,
+  "episode_seed": 797183,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 981,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2018,
+  "episode_seed": 797184,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1034,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2019,
+  "episode_seed": 797190,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1433,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2019,
+  "episode_seed": 797191,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 540,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2019,
+  "episode_seed": 797192,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 778,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "dark",
+   "noise": "noisy",
+   "shadows": "shadows"
+  }
+ },
+ {
+  "track_seed": 2019,
+  "episode_seed": 797193,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 1275,
+  "scenario": {
+   "traffic": "lead_vehicle",
+   "curvature": "sharp",
+   "lighting": "normal",
+   "noise": "clean",
+   "shadows": "no_shadows"
+  }
+ },
+ {
+  "track_seed": 2019,
+  "episode_seed": 797194,
+  "route_completion": 1.0,
+  "driving_score": 1.0,
+  "lane_departures": 0,
+  "crashed": false,
+  "collided": false,
+  "timed_out": false,
+  "steps": 544,
+  "scenario": {
+   "traffic": "free_road",
+   "curvature": "sharp",
+   "lighting": "bright",
+   "noise": "clean",
+   "shadows": "shadows"
+  }
+ }
+]

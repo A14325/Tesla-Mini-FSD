@@ -1,0 +1,95 @@
+{
+  "final": {
+    "epoch": 2,
+    "train_loss": 0.29993592200996627,
+    "ade": 0.12478402299659562,
+    "fde": 0.13146437464839208,
+    "speed_mae": 0.14948963459409992,
+    "sec": 175.08853101730347
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 0.35577370668084296,
+      "ade": 0.1534175004398491,
+      "fde": 0.1908939106547222,
+      "speed_mae": 0.1777758742799952,
+      "sec": 181.72423195838928
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.3472028653693679,
+      "ade": 0.13932726062464984,
+      "fde": 0.1567507781052774,
+      "speed_mae": 0.16898704803934134,
+      "sec": 172.39725017547607
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.29993592200996627,
+      "ade": 0.12478402299659562,
+      "fde": 0.13146437464839208,
+      "speed_mae": 0.14948963459409992,
+      "sec": 175.08853101730347
+    }
+  ],
+  "config": {
+    "seed": 0,
+    "sim": {
+      "dt": 0.1,
+      "max_steps": 2500,
+      "route_m": 500.0,
+      "lead_prob": 0.7
+    },
+    "train_tracks": [
+      0,
+      60
+    ],
+    "eval_tracks": [
+      1000,
+      1010
+    ],
+    "collect": {
+      "episodes_per_track": 1,
+      "noise_prob": 0.02,
+      "noise_steer": 0.25,
+      "noise_duration": [
+        3,
+        10
+      ]
+    },
+    "model": {
+      "frames": 3,
+      "frame_stride": 2,
+      "aux": true
+    },
+    "train": {
+      "epochs": 3,
+      "batch_size": 128,
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "aux_weight": 0.2,
+      "speed_weight": 1.0,
+      "val_fraction": 0.1
+    },
+    "dagger": {
+      "iterations": 2,
+      "episodes_per_iter": 40,
+      "beta": 0.0,
+      "finetune_epochs": 3,
+      "finetune_lr": 0.0005
+    }
+  },
+  "git": "no-git",
+  "world_size": 1,
+  "train_frames": 114435,
+  "val_frames": 12146,
+  "data": [
+    "datasets/v1",
+    "runs/engine/iter0_dagger",
+    "runs/engine/iter0_hard",
+    "runs/engine/iter1_dagger",
+    "runs/engine/iter1_hard"
+  ],
+  "params": 493534
+}

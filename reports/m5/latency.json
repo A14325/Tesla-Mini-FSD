@@ -1,0 +1,35 @@
+{
+  "model_torch_fp32": {
+    "p50_ms": 1.6205885,
+    "p99_ms": 3.591242069999999,
+    "mean_ms": 1.8733064119999998,
+    "throughput_hz": 533.8155005471684
+  },
+  "model_ort_fp32": {
+    "p50_ms": 0.6463225,
+    "p99_ms": 1.04660153,
+    "mean_ms": 0.680017376,
+    "throughput_hz": 1470.5506583996466
+  },
+  "model_ort_int8": {
+    "p50_ms": 0.3505315,
+    "p99_ms": 0.6941649999999995,
+    "mean_ms": 0.39462962700000004,
+    "throughput_hz": 2534.021602995357
+  },
+  "full_tick_ort_int8": {
+    "p50_ms": 0.9380185000000001,
+    "p99_ms": 1.3395338199999998,
+    "mean_ms": 0.948577128,
+    "throughput_hz": 1054.2105333157474
+  },
+  "model_size_mb": {
+    "fp32": 1.97594,
+    "int8": 0.534994
+  },
+  "hardware": "CPU, 1 thread (see reports for machine)",
+  "versions": {
+    "torch": "2.15.0+cu132",
+    "onnxruntime": "1.32.0"
+  }
+}

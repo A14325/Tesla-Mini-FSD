@@ -1,0 +1,110 @@
+{
+  "overall": {
+    "episodes": 30,
+    "driving_score": 0.9602777777777777,
+    "route_completion": 0.9782407407407406,
+    "lane_departures_per_ep": 0.0,
+    "off_road_rate": 0.0,
+    "collision_rate": 0.06666666666666667
+  },
+  "by_scenario": {
+    "traffic": {
+      "free_road": {
+        "episodes": 7,
+        "driving_score": 1.0,
+        "route_completion": 1.0,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.0
+      },
+      "lead_vehicle": {
+        "episodes": 23,
+        "driving_score": 0.9481884057971013,
+        "route_completion": 0.9716183574879225,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.08695652173913043
+      }
+    },
+    "curvature": {
+      "sharp": {
+        "episodes": 15,
+        "driving_score": 0.9205555555555553,
+        "route_completion": 0.9564814814814812,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.13333333333333333
+      },
+      "gentle": {
+        "episodes": 15,
+        "driving_score": 1.0,
+        "route_completion": 1.0,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.0
+      }
+    },
+    "lighting": {
+      "bright": {
+        "episodes": 6,
+        "driving_score": 1.0,
+        "route_completion": 1.0,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.0
+      },
+      "normal": {
+        "episodes": 18,
+        "driving_score": 1.0,
+        "route_completion": 1.0,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.0
+      },
+      "dark": {
+        "episodes": 6,
+        "driving_score": 0.8013888888888886,
+        "route_completion": 0.8912037037037032,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.3333333333333333
+      }
+    },
+    "noise": {
+      "clean": {
+        "episodes": 17,
+        "driving_score": 0.9633986928104574,
+        "route_completion": 0.9782135076252724,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.058823529411764705
+      },
+      "noisy": {
+        "episodes": 13,
+        "driving_score": 0.956196581196581,
+        "route_completion": 0.9782763532763531,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.07692307692307693
+      }
+    },
+    "shadows": {
+      "no_shadows": {
+        "episodes": 9,
+        "driving_score": 0.930864197530864,
+        "route_completion": 0.9588477366255144,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.1111111111111111
+      },
+      "shadows": {
+        "episodes": 21,
+        "driving_score": 0.9728835978835978,
+        "route_completion": 0.9865520282186947,
+        "lane_departures_per_ep": 0.0,
+        "off_road_rate": 0.0,
+        "collision_rate": 0.047619047619047616
+      }
+    }
+  }
+}

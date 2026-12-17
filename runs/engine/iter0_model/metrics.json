@@ -1,0 +1,93 @@
+{
+  "final": {
+    "epoch": 2,
+    "train_loss": 0.33155094885573716,
+    "ade": 0.1350423559324556,
+    "fde": 0.143415896062751,
+    "speed_mae": 0.16190837401417954,
+    "sec": 123.8487389087677
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 0.401793143769623,
+      "ade": 0.16732702418315232,
+      "fde": 0.2160076581110168,
+      "speed_mae": 0.2133966637394143,
+      "sec": 128.8324954509735
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.389011592789271,
+      "ade": 0.14805935514085014,
+      "fde": 0.17178281414791555,
+      "speed_mae": 0.17492023905666243,
+      "sec": 132.80531120300293
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.33155094885573716,
+      "ade": 0.1350423559324556,
+      "fde": 0.143415896062751,
+      "speed_mae": 0.16190837401417954,
+      "sec": 123.8487389087677
+    }
+  ],
+  "config": {
+    "seed": 0,
+    "sim": {
+      "dt": 0.1,
+      "max_steps": 2500,
+      "route_m": 500.0,
+      "lead_prob": 0.7
+    },
+    "train_tracks": [
+      0,
+      60
+    ],
+    "eval_tracks": [
+      1000,
+      1010
+    ],
+    "collect": {
+      "episodes_per_track": 1,
+      "noise_prob": 0.02,
+      "noise_steer": 0.25,
+      "noise_duration": [
+        3,
+        10
+      ]
+    },
+    "model": {
+      "frames": 3,
+      "frame_stride": 2,
+      "aux": true
+    },
+    "train": {
+      "epochs": 3,
+      "batch_size": 128,
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "aux_weight": 0.2,
+      "speed_weight": 1.0,
+      "val_fraction": 0.1
+    },
+    "dagger": {
+      "iterations": 2,
+      "episodes_per_iter": 40,
+      "beta": 0.0,
+      "finetune_epochs": 3,
+      "finetune_lr": 0.0005
+    }
+  },
+  "git": "no-git",
+  "world_size": 1,
+  "train_frames": 78598,
+  "val_frames": 9065,
+  "data": [
+    "datasets/v1",
+    "runs/engine/iter0_dagger",
+    "runs/engine/iter0_hard"
+  ],
+  "params": 493534
+}

@@ -1,0 +1,1 @@
+{"provider": "cpu", "iters": 2000, "preprocess_p50_ms": 0.001814, "tick_p50_ms": 0.336762, "tick_p99_ms": 0.639037, "tick_mean_ms": 0.37781, "throughput_hz": 2646.83, "path0": [2.45957, 0.339251]}

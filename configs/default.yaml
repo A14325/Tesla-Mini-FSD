@@ -1,0 +1,32 @@
+# All experiment settings live here (section 8: no hard-coded config).
+seed: 0
+sim:
+  dt: 0.1
+  max_steps: 2500
+  route_m: 500.0           # route length per episode
+  lead_prob: 0.7          # chance of a lead vehicle that brakes at random
+train_tracks: [0, 60]      # seeds [start, end) used for data collection ("training towns")
+eval_tracks: [1000, 1010]  # unseen seeds for closed-loop evaluation
+collect:
+  episodes_per_track: 1
+  noise_prob: 0.02        # chance per step to start a steering perturbation (DART-style)
+  noise_steer: 0.25       # rad
+  noise_duration: [3, 10] # steps
+model:
+  frames: 3               # 1 = single frame baseline
+  frame_stride: 2
+  aux: true               # auxiliary head: lateral offset, heading error, gap to lead car
+train:
+  epochs: 8
+  batch_size: 128
+  lr: 2.0e-3
+  weight_decay: 1.0e-4
+  aux_weight: 0.2
+  speed_weight: 1.0
+  val_fraction: 0.1
+dagger:
+  iterations: 2
+  episodes_per_iter: 40
+  beta: 0.0               # 0 = policy drives fully, expert only labels
+  finetune_epochs: 3
+  finetune_lr: 5.0e-4
